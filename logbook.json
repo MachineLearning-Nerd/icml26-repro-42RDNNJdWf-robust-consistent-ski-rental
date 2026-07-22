@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "title": "Repro - Ski Rental with Distributional Advice (arXiv 2603.29233)",
+  "emoji": "🎯",
+  "space_id": "DineshAI/42RDNNJdWf",
+  "paper": null,
+  "tags": [
+    "icml2026-repro",
+    "paper-42RDNNJdWf"
+  ],
+  "updated_at": "2026-07-22T18:13:11+00:00",
+  "root": {
+    "slug": "index",
+    "title": "Repro - Ski Rental with Distributional Advice (arXiv 2603.29233)",
+    "file": "pages/index.md",
+    "children": [
+      {
+        "slug": "overview",
+        "title": "Overview",
+        "file": "pages/overview/page.md",
+        "children": []
+      },
+      {
+        "slug": "claim-1-clamp-policy",
+        "title": "Claim 1 — Clamp Policy",
+        "file": "pages/claim-1-clamp-policy/page.md",
+        "children": []
+      },
+      {
+        "slug": "claim-2-robust-consistent-bound",
+        "title": "Claim 2 — Robust-Consistent Bound",
+        "file": "pages/claim-2-robust-consistent-bound/page.md",
+        "children": []
+      },
+      {
+        "slug": "claim-3-water-filling-f",
+        "title": "Claim 3 — Water-Filling F*",
+        "file": "pages/claim-3-water-filling-f/page.md",
+        "children": []
+      },
+      {
+        "slug": "claim-4-lemma-5-1-iff",
+        "title": "Claim 4 — Lemma 5.1 iff",
+        "file": "pages/claim-4-lemma-5-1-iff/page.md",
+        "children": []
+      },
+            {
+                "slug": "claim-5-experiments",
+                "title": "Claim 5 — Experiments",
+                "file": "pages/claim-5-experiments/page.md",
+                "children": []
+            },
+            {
+                "slug": "claim-5-table2-audit",
+                "title": "Claim 5 — Table 2 exact audit",
+                "file": "pages/claim-5-table2-audit/page.md",
+                "children": []
+            },
+      {
+        "slug": "methods",
+        "title": "Methods",
+        "file": "pages/methods/page.md",
+        "children": []
+      },
+      {
+        "slug": "negative-controls",
+        "title": "Negative controls",
+        "file": "pages/negative-controls/page.md",
+        "children": []
+      },
+      {
+        "slug": "conclusion",
+        "title": "Conclusion",
+        "file": "pages/conclusion/page.md",
+        "children": []
+      }
+    ]
+  },
+  "agent_view_tokens": 2465,
+    "revision": "1784743991000000000"
+}
