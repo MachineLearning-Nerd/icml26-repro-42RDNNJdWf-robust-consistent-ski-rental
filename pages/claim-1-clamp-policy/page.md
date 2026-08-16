@@ -1,5 +1,9 @@
 # Claim 1 — Clamp Policy
 
+> **Current release status: `DOCUMENTED_PAGE_ONLY`.** This historical page
+> references missing `core.py`, `verify.py`, and `outputs/verdict.json`; its
+> embedded `VERIFIED` label is not a fresh executable result.
+
 
 ---
 <!-- trackio-cell

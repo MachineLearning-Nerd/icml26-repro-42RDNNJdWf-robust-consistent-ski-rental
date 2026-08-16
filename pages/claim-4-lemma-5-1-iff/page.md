@@ -1,5 +1,8 @@
 # Claim 4 — Lemma 5.1 iff
 
+> **Current release status: `DOCUMENTED_PAGE_ONLY`.** The historical
+> characterization and negative control cannot be rerun from the tracked tree.
+
 
 ---
 <!-- trackio-cell

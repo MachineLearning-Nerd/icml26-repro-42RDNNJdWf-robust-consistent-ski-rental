@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "claim": "C5",
+  "status": "FALSIFIED_AS_STATED",
+  "producer": "repro/src/verify_table2_claim.py",
+  "command": "uv run --with numpy --with scipy python repro/src/verify_table2_claim.py",
+  "baseline_cells_matching_table": 10,
+  "baseline_cells_total": 10,
+  "strict_improvement_rows": 5,
+  "rows_total": 5,
+  "pairwise_reduction_percent_range": [1.19, 16.99],
+  "pairwise_comparisons_at_least_5_percent": 6,
+  "distributions_below_5_percent_against_both": ["unif100", "unif200"],
+  "largest_pairwise_reduction_distribution": "twopoint",
+  "lp_optimal_consistency": {
+    "unif100": 1.1318,
+    "unif200": 1.3331,
+    "gauss": 1.2351,
+    "geom": 1.2658,
+    "twopoint": 1.0414
+  },
+  "lp_max_robustness_violation": 1.4e-14,
+  "reason": "Table 2 supports strict improvement and a bimodal maximum, but its displayed range is 1.19-16.99%, not 5-20%."
+}

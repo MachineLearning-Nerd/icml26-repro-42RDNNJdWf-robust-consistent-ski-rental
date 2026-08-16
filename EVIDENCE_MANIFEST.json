@@ -1,0 +1,32 @@
+{
+  "manifest_version": 1,
+  "scope": "Published robust-and-consistent ski-rental audit surface",
+  "files": {
+    "README.md": "2541bafab7fa811d056e95ce57fbad85bfa5b5100bc9ad7de13bf3e8b08aba95",
+    "STATUS.md": "8771189dac4165bf6c9698280d1bfd5d771521d3809f18faab3afc01d6616df9",
+    "CLAIM_EVIDENCE.md": "244ef80467d89042c000041fb6785ce19259624c0927910fab64f12186371823",
+    "SOURCE_AUDIT.md": "4ee1cd65d6632fb9803099ca6583038d1e25450010ae3d0d9dc287bcfc958d86",
+    "BRANCH_AUDIT.md": "3a57ec799c7054e4e9ba215e352aa320683a104bf19d2082e5d35eee09e5c715",
+    "ENVIRONMENT.md": "80f6b4d4c82cecae626eded5c8d03913d5e9cb0c3bbec38bd8ae6049aea0721d",
+    "AUTHOR_THANK_YOU.md": "320db6c679e500979f144736f85cb5dc32187c2abd00608049dc6ba6bfa4a0a4",
+    "CITATION.cff": "1babfec1250aff554da75c27791d2c74d390d3876ebe9a3da344bf96c4ebe539",
+    "claims.json": "cb3d31afea3e61405348101c7c26e1d6bbee2f1e9a8278f7754c85974ceb1c52",
+    "REPORT.md": "6b95ea21febd7ffa1ea5704958748db46dd45175d57834a262556f6d07b5c087",
+    "verify_final.py": "a78b6c76847c88c3e7480946b4f064e072469a3a40943b17ade1dfb2b5541a31",
+    "repro/outputs/claim5_primary.json": "6d8ebcda802e522bd696fa5ff4b52b10b4cc66364f482c8447712c11d9a12975",
+    "repro/outputs/claim5_independent.json": "447820800fe7112dbdf05c7eff6dd5e6c883ff757759c0c9461b6747d9a8999a",
+    "repro/src/verify_table2_claim.py": "441a8009bbfaaf8d7333175278c41e0ff2d69c503c81928f40989d2329af17c4",
+    "repro/src/verify_table2_independent.py": "996d648467d80cc1b200b9d073be7d10f978561d9d667b5812411a0a6e96d3ab",
+    "pages/index.md": "c0a3206d13a82ca165340f5d1608c814e15715ced0425dcce343c58cf9b8e038",
+    "pages/overview/page.md": "559d048bd55c99b977aab5231b146daf6405a3f52604e267a249547698d31168",
+    "pages/methods/page.md": "5c6cf63a09feaf9783b1b9e1451f6de93bf171af8358d8dc0e9f645d0004d930",
+    "pages/conclusion/page.md": "c261e7ad2e10f14b5f07f1b90b29f00934d3494d64be57d1fc2adb18a6261f5d",
+    "pages/negative-controls/page.md": "7a27addb1e2ca9b8c55ed36ad7a083cae9cbd6ff4c41c9ef865157f871014738",
+    "pages/claim-1-clamp-policy/page.md": "2621b0b56bcabb477bfa773197e2fde019294920ec24d9250cd77b6ce3417f82",
+    "pages/claim-2-robust-consistent-bound/page.md": "1e0fea8410e373f8380ceadffd962c1c106073ba4811156d1daa32022d7770c8",
+    "pages/claim-3-water-filling-f/page.md": "8038a7ed6a768443f7d36843608723dcfe574485c78689baaf8440acc59f4ec6",
+    "pages/claim-4-lemma-5-1-iff/page.md": "ea151d912f69bba80e8fcf2c10d76b6004632b00b7d02ebc330a408898b88239",
+    "pages/claim-5-experiments/page.md": "1056bdab34e3ab9a65e401f2f4f708436c5cbe4e69b0f7bca79583461210d843",
+    "pages/claim-5-table2-audit/page.md": "0ff140a70070c5646f61e6221b37151ff0221966a4fbdbe72795a8cedf6de259"
+  }
+}

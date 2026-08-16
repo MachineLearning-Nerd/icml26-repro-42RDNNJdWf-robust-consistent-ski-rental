@@ -1,5 +1,8 @@
 # Claim 2 — Robust-Consistent Bound
 
+> **Current release status: `DOCUMENTED_PAGE_ONLY`.** The historical page's
+> core/verifier/output references are absent from the current Git tree.
+
 
 ---
 <!-- trackio-cell

@@ -1,20 +1,33 @@
 # Overview
 
+**Paper:** *Robust and Consistent Ski Rental with Distributional Advice*
 
----
-<!-- trackio-cell
-{"type": "markdown", "id": "cell_88ff1e1710ed", "created_at": "2026-07-21T16:23:00+00:00", "title": "Executive summary"}
--->
-**Ski Rental with Distributional Advice (arXiv 2603.29233, OpenReview 42RDNNJdWf) — 4 claims banked; an exact Claim 5 refutation is awaiting judge.**
+**Authors:** Jihwan Kim and Chenglin Fan
 
-Clean-room implementation of the learning-augmented ski-rental framework (rent $1/day, buy $b; predicted distribution p̂ over season length). Cost model, Clamp Policy, Water-Filling optimal CDF, and the Lemma 5.1 robustness characterization all implemented from the paper's definitions and verified independently.
+**Source:** [arXiv:2603.29233v1](https://arxiv.org/abs/2603.29233)
 
-| Claim | Statement | Verdict |
-|---|---|---|
-| C1 | Clamp Policy threshold t̃ = clamp(t\*ₚ, ⌈λb⌉, ⌊b/λ⌋) | ✅ VERIFIED |
-| C2 | Robust-Consistent bound: worst-CR ≤ 1+1/λ−1/b; CR ≤ [ρ+bθ]/(1−θ) | ✅ VERIFIED |
-| C3 | Water-Filling optimal CDF F\*(x)=min{(R−1)((1+1/(b−1))ˣ−1),1} | ✅ VERIFIED (machine precision) |
-| C4 | Lemma 5.1: R-robust ⟺ both conditions (iff) | ✅ VERIFIED (both directions) |
-| C5 | Experiments: 5–20% consistency gains vs point-prediction | 🧪 REFUTED AS STATED — awaiting judge; Table 2 gives 1.19–16.99% |
+**OpenReview:** [42RDNNJdWf](https://openreview.net/forum?id=42RDNNJdWf)
 
-**Judged baseline: 8/10.** C1–C4 remain unchanged and verified. The new deterministic C5 audit regenerates all ten Purohit baseline cells, checks the robustness LP, and shows that the paper's own displayed values contradict the claimed 5–20% range. If the judge accepts the refutation as verified, the target is 10/10.
+## Current release status
+
+This checkout is a `PARTIAL_REPRODUCTION`. The original static pages preserve
+historical C1–C4 results, but the code and output paths referenced by those
+pages are absent. They are therefore `DOCUMENTED_PAGE_ONLY` here.
+
+The current C5 audit is executable and independently cross-checked:
+
+| Claim | Status | Evidence |
+| --- | --- | --- |
+| C1 | `DOCUMENTED_PAGE_ONLY` | `pages/claim-1-clamp-policy/page.md`; missing core/verifier/output. |
+| C2 | `DOCUMENTED_PAGE_ONLY` | `pages/claim-2-robust-consistent-bound/page.md`; missing core/verifier/output. |
+| C3 | `DOCUMENTED_PAGE_ONLY` | `pages/claim-3-water-filling-f/page.md`; missing core/verifier/output. |
+| C4 | `DOCUMENTED_PAGE_ONLY` | `pages/claim-4-lemma-5-1-iff/page.md`; missing core/verifier/output. |
+| C5 | `FALSIFIED_AS_STATED` | Two routes match 10/10 Table 2 baseline cells and obtain a 1.19–16.99% reduction range, not 5–20%. |
+
+The C5 result preserves the table's qualitative findings: the proposed value
+is lower than both baselines in all five rows and the largest displayed
+reduction is on `twopoint`. It is a narrow numerical audit, not a falsification
+of the entire paper.
+
+See `CLAIM_EVIDENCE.md` for the claim-to-evidence paths and `STATUS.md` for
+the publication gate.

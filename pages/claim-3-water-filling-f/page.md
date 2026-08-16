@@ -1,5 +1,8 @@
 # Claim 3 — Water-Filling F*
 
+> **Current release status: `DOCUMENTED_PAGE_ONLY`.** The historical
+> machine-precision result has no tracked producer or output in this checkout.
+
 
 ---
 <!-- trackio-cell

@@ -1,5 +1,9 @@
 # Claim 5 — Table 2 exact audit
 
+**Current release status: `FALSIFIED_AS_STATED`.** This page is the current
+executable C5 evidence surface; its two producers and committed outputs are
+listed in `CLAIM_EVIDENCE.md`.
+
 **Outcome: VERIFIED REFUTATION.** The claim is not numerically true as stated. Table 2 does show that the proposed policy strictly improves on both Purohit-style baselines in all five rows, and its largest displayed gain is on the bi-modal `twopoint` distribution. But the ten pairwise reductions span **1.19%–16.99%**, not 5%–20%; both uniform families are below 5% against both baselines.
 
 ## Exact claim audited

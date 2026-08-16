@@ -1,8 +1,13 @@
 # Negative controls
 
+## Current release
 
----
-<!-- trackio-cell
-{"type": "markdown", "id": "cell_5f3452e59fdf", "created_at": "2026-07-21T16:23:34+00:00", "title": "Falsification built in"}
--->
-1. **Triangle-of-the-iff (C4):** a buy-on-day-2 policy is a deliberate false-positive control — it must violate robustness, and it does (E[C] > R·OPT at x=2). 2. **Bound tightness (C2):** robustness bound verified *tight* at clamp boundaries (worst-CR equals 1+1/λ−1/b exactly at λ=0.5 etc.), confirming the bound is not vacuous. 3. **F\* optimality (C3):** F\* saturates the robustness constraints with equality — any larger CDF would violate R-robustness, proving optimality rather than mere feasibility.
+The current executable negative-control/cross-check surface is the independent
+standard-library Table 2 route:
+`repro/src/verify_table2_independent.py`. It reconstructs the same baselines
+without calling the primary NumPy/SciPy implementation and reaches the same
+`FALSIFIED_AS_STATED` C5 result.
+
+The historical C4 buy-on-day-2 control and C2/C3 tightness checks are retained
+in their original pages, but their referenced core/output producers are absent
+from the current checkout. They are not counted as fresh executable evidence.

@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this audit, please cite the repository and the original paper."
+title: "ICML 2026 Robust and Consistent Ski Rental Audit"
+type: software
+authors:
+  - family-names: Jinjala
+    given-names: Dinesh
+    affiliation: MachineLearning-Nerd
+    email: 37579156+MachineLearning-Nerd@users.noreply.github.com
+repository-code: "https://github.com/MachineLearning-Nerd/icml26-robust-consistent-ski-rental-audit"
+url: "https://github.com/MachineLearning-Nerd/icml26-robust-consistent-ski-rental-audit"
+date-released: 2026-08-16
+abstract: >-
+  An independent, fail-closed audit of the ICML 2026 paper Robust and
+  Consistent Ski Rental with Distributional Advice, including an executable
+  reconstruction and narrow refutation of the displayed Table 2 percentage
+  range.
+references:
+  - type: article
+    title: "Robust and Consistent Ski Rental with Distributional Advice"
+    authors:
+      - family-names: Kim
+        given-names: Jihwan
+      - family-names: Fan
+        given-names: Chenglin
+    year: 2026
+    url: "https://arxiv.org/abs/2603.29233"

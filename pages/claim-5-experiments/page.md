@@ -1,5 +1,8 @@
 # Claim 5 — Experiments (historical attempt)
 
+> **Current release status:** superseded historical evidence. The exact Table 2
+> audit in `pages/claim-5-table2-audit/page.md` is the current C5 result.
+
 > **Superseded:** this Clamp simulation used the wrong algorithm and baseline for Table 2 and was judged inconclusive. The additive page **Claim 5 — Table 2 exact audit** now audits the exact Water-Filling/Purohit claim and reports a verified refutation. This page is retained to preserve the judged evidence history.
 
 

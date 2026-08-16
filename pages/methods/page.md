@@ -1,12 +1,32 @@
 # Methods
 
+## Current executable surface
 
----
-<!-- trackio-cell
-{"type": "markdown", "id": "cell_c80ea24b3534", "created_at": "2026-07-21T16:23:33+00:00", "title": "Clean-room core + independent derivation"}
--->
-**Core** `repro/src/core.py`: cost C_z(x)=x if z>x else b+z−1; OPT(x)=min(x,b); μ(x)=Σ(t−1)f(t); F CDF; ρₚ(t), t\*ₚ, Clamp policy, Theorem 5.2 F\*, Lemma 5.1 checker.
+The current checkout contains two C5 producers:
 
-**Independent verification:** the expected-cost identity E_z[C_z(x)] = x+(b−x)F(x)+μ(x) is *derived* from the cost model (not assumed), and Lemma 5.1's iff follows from it — so C4 is checked against an independently-obtained characterization, not a restatement. Worst-case CR for a threshold is derived analytically as max(1+(b−1)/t, 1+(t−1)/b). 1-Wasserstein error via |CDF| integral (standard). Deterministic RNG (numpy default_rng(2026)).
+1. `repro/src/verify_table2_claim.py` reconstructs the five Table 2
+   distributions, both Purohit-style baseline branches, the ten displayed
+   cells, and a finite SciPy HiGHS robustness LP.
+2. `repro/src/verify_table2_independent.py` independently reconstructs the
+   distributions, baseline PMFs, and table arithmetic using only the Python
+   standard library.
 
-**Scope:** the paper has a 6th claim area (total-variation extension / Appendix) not in the anchored 5-claim set; all five *anchored* claims are verified at full scale on CPU.
+Their committed result records are
+`repro/outputs/claim5_primary.json` and
+`repro/outputs/claim5_independent.json`.
+
+## Historical page boundary
+
+The C1–C4 pages describe a clean-room core with threshold costs, offline OPT,
+CDF/moment constraints, Clamp, and Water-Filling checks. The pages refer to
+`repro/src/core.py`, `repro/src/verify.py`, and `outputs/verdict.json`, but those
+files are not present in the current Git tree. The release does not recreate or
+silently trust them; C1–C4 remain page-only.
+
+## C5 interpretation
+
+The Table 2 audit uses `(b, R) = (50, 1.7)`, regenerates the displayed
+Purohit-majority and Purohit-mixture baselines, computes ordinary relative
+reductions, and checks the finite robustness LP. The independent route repeats
+the table arithmetic without NumPy or SciPy. Both routes agree that the
+displayed numeric range is 1.19–16.99%.

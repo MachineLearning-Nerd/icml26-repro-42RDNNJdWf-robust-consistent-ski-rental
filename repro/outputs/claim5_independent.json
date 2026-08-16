@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "claim": "C5",
+  "status": "FALSIFIED_AS_STATED",
+  "producer": "repro/src/verify_table2_independent.py",
+  "command": "python3 repro/src/verify_table2_independent.py",
+  "implementation": "Python standard library",
+  "baseline_cells_matching_table": 10,
+  "baseline_cells_total": 10,
+  "strict_improvement_rows": 5,
+  "rows_total": 5,
+  "minimum_pairwise_reduction_percent": 1.19,
+  "maximum_pairwise_reduction_percent": 16.99,
+  "distributions_with_both_reductions_below_5": ["unif100", "unif200"],
+  "largest_pairwise_reduction_distribution": "twopoint",
+  "reason": "The independent reconstruction agrees with the displayed baselines and refutes the printed 5-20% range."
+}

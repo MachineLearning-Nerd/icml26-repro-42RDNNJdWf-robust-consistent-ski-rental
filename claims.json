@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "paper": {
+    "title": "Robust and Consistent Ski Rental with Distributional Advice",
+    "authors": ["Jihwan Kim", "Chenglin Fan"],
+    "arxiv": "https://arxiv.org/abs/2603.29233",
+    "openreview": "https://openreview.net/forum?id=42RDNNJdWf",
+    "version": "v1"
+  },
+  "overall_status": "PARTIAL_REPRODUCTION",
+  "claims": [
+    {
+      "id": "C1",
+      "status": "DOCUMENTED_PAGE_ONLY",
+      "statement": "Definition 4.1 Clamp Policy threshold",
+      "producer_paths": ["repro/src/core.py", "repro/src/verify.py"],
+      "evidence_paths": ["pages/claim-1-clamp-policy/page.md"],
+      "missing_paths": ["repro/src/core.py", "repro/src/verify.py", "outputs/verdict.json"]
+    },
+    {
+      "id": "C2",
+      "status": "DOCUMENTED_PAGE_ONLY",
+      "statement": "Theorem 4.4 robust-consistent bound",
+      "producer_paths": ["repro/src/core.py", "repro/src/verify.py"],
+      "evidence_paths": ["pages/claim-2-robust-consistent-bound/page.md"],
+      "missing_paths": ["repro/src/core.py", "repro/src/verify.py", "outputs/verdict.json"]
+    },
+    {
+      "id": "C3",
+      "status": "DOCUMENTED_PAGE_ONLY",
+      "statement": "Theorem 5.2 Water-Filling optimal CDF",
+      "producer_paths": ["repro/src/core.py", "repro/src/verify.py"],
+      "evidence_paths": ["pages/claim-3-water-filling-f/page.md"],
+      "missing_paths": ["repro/src/core.py", "repro/src/verify.py", "outputs/verdict.json"]
+    },
+    {
+      "id": "C4",
+      "status": "DOCUMENTED_PAGE_ONLY",
+      "statement": "Lemma 5.1 robustness iff characterization",
+      "producer_paths": ["repro/src/core.py", "repro/src/verify.py"],
+      "evidence_paths": ["pages/claim-4-lemma-5-1-iff/page.md"],
+      "missing_paths": ["repro/src/core.py", "repro/src/verify.py", "outputs/verdict.json"]
+    },
+    {
+      "id": "C5",
+      "status": "FALSIFIED_AS_STATED",
+      "statement": "Table 2 improvements are roughly 5-20% over point-prediction baselines",
+      "producer_paths": [
+        "repro/src/verify_table2_claim.py",
+        "repro/src/verify_table2_independent.py"
+      ],
+      "evidence_paths": [
+        "pages/claim-5-table2-audit/page.md",
+        "repro/outputs/claim5_primary.json",
+        "repro/outputs/claim5_independent.json"
+      ],
+      "result": {
+        "baseline_cells_matching": "10/10",
+        "strict_improvement_rows": "5/5",
+        "reduction_percent_range": [1.19, 16.99],
+        "largest_reduction_family": "twopoint",
+        "distributions_below_5_percent": ["unif100", "unif200"],
+        "lp_max_robustness_violation": 1.4e-14
+      }
+    }
+  ],
+  "commands": [
+    "uv run --with numpy --with scipy python repro/src/verify_table2_claim.py",
+    "python3 repro/src/verify_table2_independent.py",
+    "python3 verify_final.py"
+  ]
+}
