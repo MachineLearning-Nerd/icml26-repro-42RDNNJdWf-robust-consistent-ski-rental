@@ -107,6 +107,10 @@ hashes, branch set, and commit attribution.
 - `CITATION.cff` and `AUTHOR_THANK_YOU.md` — citation and author note.
 - `EVIDENCE_MANIFEST.json` and `verify_final.py` — integrity and release gate.
 
+## Thank you
+
+Thank you to the paper authors for making this research available for study. The full acknowledgment is in [`AUTHOR_THANK_YOU.md`](AUTHOR_THANK_YOU.md).
+
 ## Branches and attribution
 
 The source checkout contains only `main`; no `orx/*` branch exists. The final
